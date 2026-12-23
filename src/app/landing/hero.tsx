@@ -47,7 +47,7 @@ const LandingHeroSection: React.FC<HeroProps> = ({ variant = "default" }) => {
                 {/* Enhanced Badge */}
                 <div className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium transition-colors rounded-full bg-primary/10 text-primary hover:bg-primary/20">
                   <SparklesIcon className="w-4 h-4" />
-                  <span>Now Enrolling for September 2025</span>
+                  <span>Now Enrolling for September 2027</span>
                 </div>
 
                 {/* Enhanced Heading */}
@@ -82,7 +82,7 @@ const LandingHeroSection: React.FC<HeroProps> = ({ variant = "default" }) => {
                   className="px-8 py-4 text-lg group btn btn-secondary"
                 >
                   <span className="flex items-center gap-2">
-                    Schedule a Tour
+                    Book a School Tour
                     <ChevronDownIcon className="w-5 h-5 transition-transform group-hover:translate-y-1" />
                   </span>
                 </Link>
@@ -146,7 +146,7 @@ const LandingHeroSection: React.FC<HeroProps> = ({ variant = "default" }) => {
               <div className="space-y-9">
                 {/* Enhanced Badge */}
                 <HeaderTag
-                  title="Now Enrolling for September 2025"
+                  title="Now Enrolling for September 2027"
                   className="text-white"
                 />
 
@@ -182,7 +182,7 @@ const LandingHeroSection: React.FC<HeroProps> = ({ variant = "default" }) => {
                   className="max-sm:px-4 max-md:py-3 px-8 py-4 text-base sm:text-lg group btn btn-secondary"
                 >
                   <span className="flex items-center gap-2">
-                    Schedule a Tour
+                    Book a School Tour
                     <ChevronDownIcon className="w-5 h-5 transition-transform group-hover:translate-y-1" />
                   </span>
                 </Link>
@@ -223,23 +223,18 @@ const LandingHeroSection: React.FC<HeroProps> = ({ variant = "default" }) => {
         >
           <div className="flex items-center gap-2 px-4 py-2 mx-auto text-sm font-medium transition-colors rounded-full bg-primary/10 text-primary hover:bg-primary/20 w-fit">
             <SparklesIcon className="w-4 h-4" />
-            <span>Now Enrolling for September 2026</span>
+            <span>Now Enrolling for September 2027</span>
           </div>
 
           <div className="relative container my-auto mx-auto flex flex-col-reverse lg:flex-row items-center justify-between gap-12 z-10">
             {/* Left Content */}
             <div className="w-full flex flex-col justify-center gap-8 max-w-2xl lg:max-w-3xl text-center lg:text-left">
               <h1 className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-semibold leading-tight md:leading-[1.2] text-gray-900 font-heading">
-                Africa's Most <span className="font-bolds">Forward-Thinking</span>
-                <span className="block mt-2 gradient-text">
-                  Early Childhood & Primary Institution
-                </span>
+                Inspiring Minds.<span className="block mt-2 gradient-text">Shaping the Future.</span>
               </h1>
 
               <p className="text-lg sm:text-xl text-gray-600 lg:max-w-xl">
-                Where innovation meets education. Ghana's pioneering institution
-                combining Cambridge Curriculum and Reggio Emilia principles with
-                AI-powered learning.
+                A future-focused international school in Accra, Ghana, combining Cambridge education, technological innovation and global learning through an expanding academic pathway from Early Years to A Levels.
               </p>
 
               <div className="container gap-8 mt-auto mb-20 grid-cols-4 hidden">
@@ -315,7 +310,7 @@ const LandingHeroSection: React.FC<HeroProps> = ({ variant = "default" }) => {
                   className="w-full md:flex-1 px-8 py-4 text-lg group btn btn-secondary flex justify-center"
                 >
                   <span className="flex items-center justify-center gap-2">
-                    Schedule a Tour
+                    Book a School Tour
                     <ChevronDownIcon className="w-5 h-5 transition-transform group-hover:translate-y-1" />
                   </span>
                 </Link>

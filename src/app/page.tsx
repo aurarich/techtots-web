@@ -4,8 +4,8 @@ import {
   SparklesIcon,
 } from "@heroicons/react/24/outline";
 
-import WhyChooseUsSection from "./landing/why-choose-us";
-import OurProgrammes from "./landing/our-programs";
+
+
 import TechInnovationSection from "./landing/tech_innovation";
 import AnimatedWave from "@/components/Wave";
 import LandingHeroSection from "./landing/hero";
@@ -27,10 +27,10 @@ function SummerSchoolFab() {
 
           <div className="hidden sm:block">
             <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/80">
-              Limited Slots
+              Programme Information
             </p>
             <p className="text-sm font-bold leading-none">
-              Summer School 2026
+              Summer School 2027
             </p>
           </div>
 
@@ -98,9 +98,9 @@ export default function Home() {
       <LandingHeroSection variant="side" />
       <SummerSchoolFab />
 
-      <WhyChooseUsSection />
-      <OurProgrammes />
-      <TechInnovationSection />
+      <section className="bg-[#f1f8fd] section py-16"><div className="container mx-auto text-center"><h2 className="mb-6 text-3xl md:text-4xl font-bold font-heading text-gray-900">Introducing Cambridge Lower Secondary</h2><p className="mx-auto max-w-3xl text-lg text-gray-600 mb-4">Years 7–9 | September 2027 Entry</p><p className="mx-auto max-w-3xl text-lg text-gray-600 mb-4">A new chapter begins at TechTots. Our Lower Secondary programme combines academic rigour with advanced technology education, preparing learners for Cambridge IGCSE and further academic study.</p><p className="mx-auto max-w-3xl text-lg text-gray-600 mb-4">Admissions open in January 2027.</p><div className="flex flex-wrap justify-center gap-4 mt-6"><Link href="/programmes" className="btn btn-primary">Explore Lower Secondary</Link><Link href="/contact" className="btn btn-secondary">Register Your Interest</Link></div></div></section>
+      <section className="bg-white section py-16"><div className="container mx-auto text-center"><h2 className="mb-6 text-3xl md:text-4xl font-bold font-heading text-gray-900">Our Academic Programmes</h2><div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 mt-8"><article className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm"><h3 className="text-xl font-semibold text-gray-900 mb-3">Crèche</h3><p className="text-gray-600">A nurturing environment that supports early childhood development, sensory exploration and independence.</p></article><article className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm"><h3 className="text-xl font-semibold text-gray-900 mb-3">Cambridge Early Years</h3><p className="text-gray-600">A strong foundation for lifelong learning through the Cambridge curriculum, Reggio Emilia principles and purposeful play.</p></article><article className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm"><h3 className="text-xl font-semibold text-gray-900 mb-3">Cambridge Primary | Stages 1–6</h3><p className="text-gray-600">A rigorous and broad-based curriculum that develops academic competence, critical thinking and creativity.</p></article><article className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm"><h3 className="text-xl font-semibold text-gray-900 mb-3">Cambridge Lower Secondary | Years 7–9</h3><p className="text-gray-600">A challenging academic programme that promotes independent learning, research and practical application of knowledge. Launching September 2027.</p></article><article className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm"><h3 className="text-xl font-semibold text-gray-900 mb-3">Cambridge IGCSE | Years 10–11</h3><p className="text-gray-600">An internationally recognised qualification pathway offering subject specialisation and preparation for advanced studies. Launching September 2028.</p></article><article className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm"><h3 className="text-xl font-semibold text-gray-900 mb-3">Cambridge International AS & A Levels | Years 12–13</h3><p className="text-gray-600">Advanced academic preparation for university education and specialised career pathways. Launching September 2029.</p></article></div><Link href="/programmes" className="btn btn-primary inline-flex mt-8">Explore Our Programmes</Link></div></section>
+      <section className="bg-[#fbf5ef] section py-16"><div className="container mx-auto text-center"><h2 className="mb-6 text-3xl md:text-4xl font-bold font-heading text-gray-900">The TechTots Advantage</h2><div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 mt-8"><article className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm"><h3 className="text-xl font-semibold text-gray-900 mb-3">Academic Excellence</h3><p className="text-gray-600">Internationally benchmarked Cambridge education, complemented by innovative teaching methods and personalised learning.</p></article><article className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm"><h3 className="text-xl font-semibold text-gray-900 mb-3">Technology & Innovation</h3><p className="text-gray-600">Hands-on learning in artificial intelligence, robotics, coding, computing, engineering and digital literacy.</p></article><article className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm"><h3 className="text-xl font-semibold text-gray-900 mb-3">Global Opportunities</h3><p className="text-gray-600">International competitions, school immersion programmes and cross-cultural learning experiences.</p></article><article className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm"><h3 className="text-xl font-semibold text-gray-900 mb-3">Holistic Development</h3><p className="text-gray-600">A balanced education that nurtures character, leadership, entrepreneurship, creativity, physical and emotional wellbeing.</p></article></div></div></section><TechInnovationSection /><section className="bg-[#f1f8fd] section py-16"><div className="container mx-auto text-center"><h2 className="mb-6 text-3xl md:text-4xl font-bold font-heading text-gray-900">The Wonder Lab</h2><p className="mx-auto max-w-3xl text-lg text-gray-600 mb-4">Where Ideas Come to Life</p><p className="mx-auto max-w-3xl text-lg text-gray-600 mb-4">Our Wonder Lab provides opportunities for learners to experiment, design, build and solve real-world problems through science, technology and engineering.</p><p className="mx-auto max-w-3xl text-lg text-gray-600 mb-4">From programming robots to developing innovative solutions, learners are encouraged to turn their curiosity into meaningful creations.</p><Link href="/wonderlab" className="btn btn-primary inline-flex mt-8">Discover the Wonder Lab</Link></div></section><section className="bg-white section py-16"><div className="container mx-auto text-center"><h2 className="mb-6 text-3xl md:text-4xl font-bold font-heading text-gray-900">Beyond the Classroom</h2><p className="mx-auto max-w-3xl text-lg text-gray-600 mb-4">Every learner deserves opportunities to discover their interests and develop their talents.</p><p className="mx-auto max-w-3xl text-lg text-gray-600 mb-4">Our enrichment programmes include:</p><ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"><li className="rounded-xl bg-[#fbf5ef] p-5">Sports and Physical Education</li><li className="rounded-xl bg-[#fbf5ef] p-5">Music and Performing Arts</li><li className="rounded-xl bg-[#fbf5ef] p-5">Creative Arts and Design</li><li className="rounded-xl bg-[#fbf5ef] p-5">Entrepreneurship and Financial Literacy</li><li className="rounded-xl bg-[#fbf5ef] p-5">Media and Broadcasting</li><li className="rounded-xl bg-[#fbf5ef] p-5">Leadership and Wellbeing</li></ul><Link href="/enrichment" className="btn btn-primary inline-flex mt-8">Explore Student Life</Link></div></section><section className="bg-[#f1f8fd] section py-16"><div className="container mx-auto text-center"><h2 className="mb-6 text-3xl md:text-4xl font-bold font-heading text-gray-900">From Ghana to the World</h2><p className="mx-auto max-w-3xl text-lg text-gray-600 mb-4">Our international programmes expose learners to new cultures, educational experiences and opportunities to compete on the global stage.</p><p className="mx-auto max-w-3xl text-lg text-gray-600 mb-4">Through international robotics competitions and school immersion programmes, we bring the world closer to our learners.</p><Link href="/contact" className="btn btn-primary inline-flex mt-8">Explore International Programmes</Link></div></section>
 
       <div className="relative rotate-180 bg-white">
         <AnimatedWave
@@ -167,7 +167,7 @@ export default function Home() {
                 href="/get-started/schedule-tour"
                 className="btn btn-primary inline-flex items-center gap-2 px-8 py-4 text-lg font-medium text-white transition-all"
               >
-                Schedule a Tour
+                Book a School Tour
                 <ArrowRightIcon className="h-5 w-5 transition-transform group-hover:translate-x-1" />
               </Link>
             </div>
@@ -222,12 +222,11 @@ export default function Home() {
         <div className="container relative z-10">
           <div className="mx-auto max-w-4xl text-center">
             <h2 className="mb-6 text-4xl font-bold text-white font-heading md:text-5xl">
-              Join Our Community
+              Visit Our School
             </h2>
 
             <p className="mb-8 text-xl text-white">
-              Take the first step towards your child&apos;s future in
-              technology and innovation.
+              Experience the TechTots learning environment, meet our facilitators and discover the educational opportunities available to your child.
             </p>
 
             <div className="flex flex-col justify-center gap-6 sm:flex-row">
@@ -239,7 +238,7 @@ export default function Home() {
                 href="/get-started/schedule-tour"
                 className="btn btn-secondary px-8 py-4 text-lg"
               >
-                Schedule a Tour
+                Book a School Tour
               </Link>
             </div>
           </div>

@@ -26,7 +26,7 @@ export default function AdmissionsPage() {
           <div className="max-w-4xl mx-auto space-y-8 text-center">
             <div className="inline-flex bg-white/30 items-center gap-2 px-4 py-2 text-sm font-medium transition-colors rounded-full hover:bg-white/40">
               <SparklesIcon className="size-4 text-white" />
-              <span className="text-white">Now Enrolling for September 2025</span>
+              <span className="text-white">Now Enrolling for September 2027</span>
             </div>
             <h1 className="text-4xl font-bold leading-tight text-white font-heading md:text-5xl">
               Enroll Your Child at <span>TechTots</span>
@@ -152,44 +152,11 @@ export default function AdmissionsPage() {
         </div>
       </section>
 
-      {/* Tuition Section */}
-      <section className="relative py-20 overflow-hidden bg-slate-100 hidden">
-        <div className="container">
-          <div className="max-w-4xl mx-auto">
-            <div className="p-8 transition-transform border rounded-lg bg-white border-accent/20">
-              <h2 className="mb-6 text-2xl font-bold text-center text-gray-900">
-                Tuition & Fees
-              </h2>
-              <p className="mb-8 text-center text-gray-600">
-                Our tuition reflects the premium nature of the learning
-                experience and the extensive resources available to every child.
-              </p>
-              <div className="grid gap-6 md:grid-cols-3">
-                {[
-                  { program: "Crèche", fee: "Contact for Details" },
-                  { program: "Nursery", fee: "Contact for Details" },
-                  { program: "KG", fee: "Contact for Details" },
-                ].map((item, index) => (
-                  <div
-                    key={index}
-                    className="p-6 text-center transition-transform border rounded-lg bg-white/50 backdrop-blur-sm border-accent/20 hover:scale-105"
-                  >
-                    <h3 className="mb-2 text-xl font-bold text-gray-900">
-                      {item.program}
-                    </h3>
-                    <p className="text-primary">{item.fee}</p>
-                  </div>
-                ))}
-              </div>
-              <div className="mt-8 text-center">
-                <p className="text-gray-600">
-                  Payment plans available. Early Bird discounts for first 20
-                  enrollments.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
+      <section className="bg-slate-100 px-4 py-12 text-center">
+        <h2 className="mb-4 text-2xl font-bold text-gray-900">Tuition & Fees</h2>
+        <a className="font-medium text-primary underline underline-offset-4" href="/tuition">
+          View admission fees, tuition, learning materials and meal costs
+        </a>
       </section>
 
       {/* CTA Section */}

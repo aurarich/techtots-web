@@ -725,6 +725,10 @@ export default function Page() {
             learning.
           </p>
 
+          <Link href="/tuition#activities" className="my-5 inline-block font-medium text-primary underline underline-offset-4">
+            See which activities are included and which have an extra fee
+          </Link>
+
           <div className="mt-16 space-y-10">
             {enrichmentProgrammes.map((section) => (
               <div

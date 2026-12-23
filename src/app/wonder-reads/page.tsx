@@ -12,7 +12,7 @@ import {
 } from '@heroicons/react/24/outline';
 
 export const metadata: Metadata = {
-  title: 'WonderReads 2026–2027',
+  title: 'WonderReads 2027–2028',
   description:
     'WonderReads is TechTots’ structured reading comprehension and literacy development programme for learners aged 4–15, powered by Scholastic Early Bird and Literacy Pro.',
 };
@@ -77,11 +77,11 @@ export default function Page() {
           <div className="mx-auto max-w-5xl text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm font-medium text-white backdrop-blur-sm">
               <SparklesIcon className="size-4" />
-              <span>Now Enrolling for 2026–2027</span>
+              <span>2027–2028 Programme</span>
             </div>
 
             <h1 className="mt-6 text-4xl font-bold leading-tight text-white font-heading md:text-6xl">
-              WonderReads 2026–2027
+              WonderReads 2027–2028
             </h1>
 
             <p className="mx-auto mt-4 max-w-3xl text-lg leading-8 text-white/85 md:text-xl">
@@ -104,9 +104,9 @@ export default function Page() {
                   <span className="text-sm font-semibold">Programme Period</span>
                 </div>
                 <p className="text-sm leading-6 text-white">
-                  20th September 2026
+                  Dates to be announced
                   <br />
-                  to 19th June 2027
+
                 </p>
               </div>
 
@@ -197,11 +197,7 @@ export default function Page() {
               <div className="absolute -bottom-6 -right-6 h-40 w-40 rounded-full bg-sky-100 blur-3xl" />
 
               <div className="relative overflow-hidden rounded-[2rem] border border-slate-100 bg-white p-3 shadow-2xl transition duration-500 hover:-translate-y-1 hover:shadow-[0_30px_80px_rgba(15,23,42,0.16)]">
-                <img
-                  src="/images/summer2027.jpeg"
-                  alt="TechTots WonderReads 2026–2027 programme flyer"
-                  className="w-full rounded-[1.5rem] object-cover"
-                />
+                <p className="p-6 text-center">2027–2028 programme flyer coming soon.</p>
               </div>
             </div>
           </div>
@@ -373,7 +369,7 @@ export default function Page() {
                 <div>
                   <p className="font-semibold">Programme Calendar</p>
                   <p className="text-white/85">
-                    20th September 2026 – 19th June 2027 (monthly support sessions from September to June)
+                    2027–2028 dates to be announced
                   </p>
                 </div>
               </div>

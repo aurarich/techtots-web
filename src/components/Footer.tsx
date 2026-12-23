@@ -15,13 +15,13 @@ export default function Footer() {
             <img src="/logo.svg" alt='Logo' width={100} height={100} />
         <div className="grid grid-cols-1 gap-12 md:grid-cols-4">
           <div className="space-y-4">
-            <h3 className="text-2xl font-semibold text-white font-heading">TechTots</h3>
+            <h3 className="text-2xl font-semibold text-white font-heading">TECHTOTS INTERNATIONAL SCHOOL</h3>
             <p className="text-gray-400">
-              Africa’s most forward-thinking Early Years and Primary institution — where innovation, creativity, and global citizenship begin in the earliest years.
+              Tech-Ready Tots. World-Ready Kids. <a className="underline" href="https://www.tiktok.com/@techtotsgh" target="_blank" rel="noopener noreferrer">TikTok: @techtotsgh</a>
             </p>
             <div className="flex space-x-4">
               <a 
-                href="https://facebook.com/techtots" 
+                href="https://facebook.com/techtotsgh"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="text-gray-400 hover:text-[#F5E6D3] transition-colors"
@@ -32,7 +32,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a 
-                href="https://instagram.com/techtots" 
+                href="https://instagram.com/techtotsgh"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="text-gray-400 hover:text-[#F5E6D3] transition-colors"
@@ -65,7 +65,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/enrichment" className="text-gray-400 hover:text-[#F5E6D3] transition-colors">
+                <Link href="/programmes" className="text-gray-400 hover:text-[#F5E6D3] transition-colors">
                   Our Programmes
                 </Link>
               </li>
@@ -114,13 +114,13 @@ export default function Footer() {
               <li className="flex items-center space-x-3">
                 <DevicePhoneMobileIcon className="w-5 h-5 text-[#F5E6D3]" />
                 <a href="tel:+233256124133" className="hover:text-[#F5E6D3] transition-colors">
-                  +233 (0) 256124133
+                  +233 25 612 4133
                 </a>
               </li>
               <li className="flex items-center space-x-3">
                 <MapPinIcon className="w-5 h-5 text-[#F5E6D3]" />
                 <a href="https://maps.google.com/?q=TechTots+International+School+Pokuase" target="_blank" rel="noopener noreferrer" className="hover:text-[#F5E6D3] transition-colors">
-                  GG 232-3777, GRIDCO Avenue, Nr ACP Estate, Pokuase
+                  GRIDCO Avenue, near ACP Estate, Pokuase, Accra, Ghana. Digital Address: GG 232-3777
                 </a>
               </li>
               <li className="flex items-center space-x-3">

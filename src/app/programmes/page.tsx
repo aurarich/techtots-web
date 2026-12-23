@@ -94,6 +94,10 @@ export default function Page() {
                 <div className="container max-w-7xl mx-auto px-4 text-center">
                     <h1 className="mb-12 text-4xl font-bold text-gray-900 font-heading md:text-5xl">Our Enrichment Programmes</h1>
 
+                    <Link href="/tuition#activities" className="my-5 inline-block font-medium text-primary underline underline-offset-4">
+                      See which activities are included and which have an extra fee
+                    </Link>
+
                     <div className="space-y-16">
                         {[
                             {
