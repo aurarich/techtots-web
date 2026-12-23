@@ -25,11 +25,11 @@ const openSans = Open_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "TechTots International School",
+    default: "Cambridge Early Years, Primary & Lower Secondary | TechTots International School",
     template: "%s | TechTots International School",
   },
   description:
-    "Nurturing young innovators through technology-infused early education",
+    "Explore TechTots International School in Accra, offering Cambridge Early Years, Primary and Lower Secondary education enriched with AI, robotics, STEM, innovation and leadership development.",
   keywords: [
     "TechTots",
     "International School",

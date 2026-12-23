@@ -6,7 +6,7 @@ import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline';
 
 const navigation = [
   { name: 'Home', href: '/' },
-  { name: 'Our Programmes', href: '/enrichment' },
+  { name: 'Our Programmes', href: '/programmes' },
   // { name: 'Summer School', href: '/summer-school' },
    { name: 'Wonder Reads', href: '/wonder-reads' },
   { name: 'Tuition & Fees', href: '/tuition' },
@@ -37,8 +37,8 @@ export default function Navbar() {
       </div>
 
       <header className="sticky top-0 z-[999] border-b border-gray-200 bg-white/80 py-2 backdrop-blur-lg transition-all duration-500">
-        <nav className="container mx-auto px-4 sm:px-6 lg:px-8" aria-label="Global">
-          <div className="grid h-20 grid-cols-[auto_1fr_auto] items-center gap-8">
+        <nav className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8" aria-label="Global">
+          <div className="grid h-20 grid-cols-[auto_1fr_auto] items-center gap-4">
             {/* Logo */}
             <div className="flex items-center gap-3">
               <img src="/logo.svg" alt="Logo" width={60} height={60} />
@@ -53,8 +53,8 @@ export default function Navbar() {
             </div>
 
             {/* Desktop Navigation */}
-         <div className="hidden min-w-0 justify-center px-8 xl:px-12 lg:flex">
-              <div className="flex min-w-0 items-center justify-center gap-5 xl:gap-5">
+         <div className="hidden min-w-0 justify-center px-2 2xl:flex">
+              <div className="flex min-w-0 items-center justify-center gap-4">
                 {navigation.map((item) => (
                   <Link
                     key={item.name}
@@ -68,14 +68,14 @@ export default function Navbar() {
             </div>
 
             {/* Desktop CTA */}
-            <div className="hidden lg:flex">
+            <div className="hidden 2xl:flex">
               <Link href="/application" className="btn btn-primary px-6 py-3 whitespace-nowrap">
                 Apply Now
               </Link>
             </div>
 
             {/* Mobile Toggle */}
-            <div className="ml-auto flex lg:hidden">
+            <div className="ml-auto flex 2xl:hidden">
               <button
                 type="button"
                 className="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700"
@@ -89,7 +89,7 @@ export default function Navbar() {
         </nav>
 
         {/* Mobile menu */}
-        <div className={`lg:hidden ${mobileMenuOpen ? 'sticky inset-0 z-50' : 'hidden'}`}>
+        <div className={`2xl:hidden ${mobileMenuOpen ? 'sticky inset-0 z-50' : 'hidden'}`}>
           <div className="fixed inset-0 bg-gray-900/80" aria-hidden="true" />
           <div className="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white px-6 py-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10">
             <div className="flex items-center justify-between">

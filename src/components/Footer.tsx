@@ -17,7 +17,7 @@ export default function Footer() {
           <div className="space-y-4">
             <h3 className="text-2xl font-semibold text-white font-heading">TECHTOTS INTERNATIONAL SCHOOL</h3>
             <p className="text-gray-400">
-              Tech-Ready Tots. World-Ready Kids. <a className="underline" href="https://www.tiktok.com/@techtotsgh" target="_blank" rel="noopener noreferrer">TikTok: @techtotsgh</a>
+              A forward-thinking international school in Ghana, combining Cambridge academic excellence with technology, innovation, creativity and leadership to prepare the next generation of global thinkers and problem-solvers. <a className="underline" href="https://www.tiktok.com/@techtotsgh" target="_blank" rel="noopener noreferrer">TikTok: @techtotsgh</a>
             </p>
             <div className="flex space-x-4">
               <a 
